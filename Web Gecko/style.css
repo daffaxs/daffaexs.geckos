@@ -1,0 +1,536 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fffadd;
+    color: #222222;
+    line-height: 1.7;
+}
+
+#home, #about, #katalog, #affiliate, #contact {
+    scroll-margin-top: 52px;
+}
+
+/* NAVBAR */
+.container-navbar {
+    background-color: #558B2F;
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.ul-navbar {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.li-navbar a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: opacity 0.2s;
+}
+
+.li-navbar a:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+/* HERO / LOGO */
+.container-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+    padding: 30px 20px;
+}
+
+.logo-utama {
+    width: 320px;
+    max-width: 85%;
+    height: auto;
+    mix-blend-mode: multiply;
+    filter: brightness(1.08) contrast(1.08);
+    -webkit-mask-image: radial-gradient(circle, #000 62%, transparent 95%);
+    mask-image: radial-gradient(circle, #000 62%, transparent 95%);
+}
+
+/* BAR HIJAU WELCOME */
+.banner-welcome {
+    background-color: #8BC34A;
+    color: #1B2E0A;
+    text-align: center;
+    padding: 28px 20px;
+}
+
+.banner-welcome h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.banner-welcome p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* ABOUT */
+.section-penjelasan {
+    max-width: 940px;
+    margin: 0 auto;
+    padding: 65px 24px;
+}
+
+.section-penjelasan h2 {
+    font-size: 25px;
+    color: #335C18;
+    margin-bottom: 14px;
+}
+
+.section-penjelasan p {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 24px;
+}
+
+.grid-penjelasan {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.kotak-info {
+    background-color: #FFFFFF;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #DCD6BE;
+}
+
+.kotak-info h3 {
+    font-size: 17px;
+    color: #335C18;
+    margin-bottom: 8px;
+}
+
+.kotak-info p {
+    font-size: 14.5px;
+    margin-bottom: 0;
+}
+
+/* KATALOG GECKO */
+.section-katalog {
+    background-color: #EFECE0;
+    padding: 65px 24px;
+    border-top: 1px solid #DFD9C3;
+}
+
+.wrapper-katalog {
+    max-width: 940px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.wrapper-katalog h2 {
+    font-size: 25px;
+    color: #335C18;
+    margin-bottom: 8px;
+}
+
+.sub-katalog {
+    font-size: 15px;
+    color: #555555;
+    margin-bottom: 24px;
+}
+
+.ref-active-banner {
+    background-color: #335C18;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+}
+
+.grid-katalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    text-align: left;
+}
+
+.card-gecko {
+    background-color: #FFFFFF;
+    border: 1px solid #D8D1B8;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+}
+
+/* SLOT FOTO GECKO */
+.card-img-box {
+    width: 100%;
+    height: 215px;
+    background-color: #E4DEC9;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid #E5DFC8;
+}
+
+.card-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.card-gecko:hover .card-img-box img {
+    transform: scale(1.04);
+}
+
+.img-placeholder {
+    display: none;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    color: #6B6652;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.card-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.badge-stok {
+    background-color: #E8F5E9;
+    color: #2E7D32;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+.kode-id {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #777777;
+}
+
+.card-gecko h3 {
+    font-size: 19px;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.spec-list {
+    list-style: none;
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 16px;
+    border-top: 1px dashed #E0DAC4;
+    padding-top: 10px;
+}
+
+.spec-list li {
+    margin-bottom: 4px;
+}
+
+.spec-list span {
+    font-weight: 600;
+    color: #222222;
+}
+
+.harga-gecko {
+    font-size: 20px;
+    font-weight: 800;
+    color: #335C18;
+    margin-top: auto;
+    margin-bottom: 14px;
+}
+
+.card-actions {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 8px;
+}
+
+.btn-wa, .btn-shopee {
+    text-align: center;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 10px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.btn-wa {
+    background-color: #558B2F;
+    color: #FFFFFF;
+}
+
+.btn-wa:hover {
+    background-color: #335C18;
+}
+
+.btn-shopee {
+    background-color: #F4F1E6;
+    color: #335C18;
+    border: 1px solid #C8C0A6;
+}
+
+.btn-shopee:hover {
+    background-color: #E6E0CD;
+}
+
+/* SECTION PROGRAM AFFILIATE */
+.section-affiliate {
+    background-color: #E7EDD8;
+    padding: 65px 24px;
+    border-top: 1px solid #D0DBB8;
+}
+
+.affiliate-wrapper {
+    max-width: 940px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.badge-affiliate {
+    display: inline-block;
+    background-color: #335C18;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    padding: 5px 14px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+}
+
+.affiliate-wrapper h2 {
+    font-size: 26px;
+    color: #244210;
+    margin-bottom: 12px;
+}
+
+.affiliate-desc {
+    max-width: 700px;
+    margin: 0 auto 32px;
+    font-size: 16px;
+    color: #2E3824;
+}
+
+.grid-affiliate {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    text-align: left;
+    margin-bottom: 28px;
+}
+
+.step-card {
+    background-color: #FFFFFF;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #C8D4B0;
+}
+
+.step-number {
+    display: inline-block;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #558B2F;
+    background-color: #EEF5E2;
+    padding: 3px 10px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.step-card h3 {
+    font-size: 17px;
+    color: #244210;
+    margin-bottom: 8px;
+}
+
+.step-card p {
+    font-size: 14.5px;
+    color: #444444;
+    margin-bottom: 0;
+}
+
+/* GENERATOR LINK REFERRAL */
+.ref-generator-box {
+    background-color: #FFFFFF;
+    border: 1px solid #C8D4B0;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 560px;
+    margin: 0 auto 28px;
+}
+
+.ref-generator-box h4 {
+    font-size: 17px;
+    color: #244210;
+    margin-bottom: 4px;
+}
+
+.ref-generator-box p {
+    font-size: 14px;
+    color: #555555;
+    margin-bottom: 14px;
+}
+
+.ref-input-group {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+.ref-input-group input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1.5px solid #C8D4B0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.ref-input-group input:focus {
+    border-color: #558B2F;
+}
+
+.ref-input-group button {
+    background-color: #335C18;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.ref-input-group button:hover {
+    background-color: #244210;
+}
+
+.hasil-ref {
+    margin-top: 12px;
+    margin-bottom: 0 !important;
+    font-size: 13px !important;
+    color: #335C18 !important;
+    word-break: break-all;
+}
+
+.affiliate-actions {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn-affiliate {
+    display: inline-block;
+    background-color: #558B2F;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 13px 26px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.btn-affiliate:hover {
+    background-color: #335C18;
+}
+
+.btn-drive {
+    display: inline-block;
+    background-color: #FFFFFF;
+    color: #335C18;
+    border: 1.5px solid #558B2F;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.btn-drive:hover {
+    background-color: #F4F8EC;
+}
+
+/* FOOTER / CONTACT */
+.container-footer {
+    background-color: #335C18;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 44px 20px;
+}
+
+.h3-footer {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.footer-sub {
+    font-size: 14px;
+    opacity: 0.88;
+    margin-bottom: 18px;
+}
+
+.link-sosmed {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.link-sosmed a {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 9px 20px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.link-sosmed a:hover {
+    background-color: rgba(255, 255, 255, 0.26);
+}
